@@ -1,0 +1,25 @@
+table, th, td {
+  border:1px solid rgb(0, 0, 0);
+}
+
+.testbutton2{
+   background-color: #04AA6D;
+  color: white;
+  font-size: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.calcbtn{
+    background-color: #8394f5;
+  color: white;
+  font-size: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
